@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:metavr="http://schemas.meta.com/metavr-sdk" package="jp.codex.lokikissquest" android:versionCode="16" android:versionName="0.16">
+ <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="32"/>
+ <metavr:uses-metavr-sdk metavr:minSdkVersion="207" metavr:targetSdkVersion="210"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-permission android:name="android.permission.WAKE_LOCK"/>
+ <uses-feature android:name="android.hardware.vr.headtracking" android:required="true" android:version="1"/>
+ <uses-feature android:name="com.oculus.feature.PASSTHROUGH" android:required="true"/>
+ <queries>
+  <intent>
+   <action android:name="android.speech.RecognitionService"/>
+  </intent>
+ </queries>
+ <application android:label="ロキと、キス Quest" android:icon="@mipmap/ic_launcher" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen" android:allowBackup="false" android:debuggable="true">
+  <activity android:name=".Encounter" android:exported="true" android:excludeFromRecents="true" android:launchMode="singleTask" android:resizeableActivity="false" android:screenOrientation="landscape" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|density|uiMode">
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.LAUNCHER"/>
+    <category android:name="com.oculus.intent.category.VR"/>
+    <category android:name="org.khronos.openxr.intent.category.IMMERSIVE_HMD"/>
+   </intent-filter>
+  </activity>
+ </application>
+</manifest>

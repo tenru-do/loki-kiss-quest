@@ -1,0 +1,8 @@
+/build/
+.cursor/
+*.apk
+*.keystore
+promo/
+third_party/headers/
+third_party/*.zip
+third_party/*.aar
