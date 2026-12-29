@@ -8,11 +8,17 @@ Questでは空間の中にロキが立ち、頭の位置と向きに合わせて
 
 ## インストール
 
-[Releases](https://github.com/tenru-do/loki-kiss-quest/releases) の `loki-kiss-quest.apk` を使います。
+APK は GitHub から誰でもダウンロードできます。ログインは不要です。
+
+- リリースページ: https://github.com/tenru-do/loki-kiss-quest/releases/tag/v0.16
+- 直接ダウンロード: https://github.com/tenru-do/loki-kiss-quest/releases/download/v0.16/loki-kiss-quest.apk
+
+新規の Quest に入れるには、開発者モードと ADB が必要です。Meta のストアからは入れられません。ヘッドセットのブラウザで APK を開くだけでも入りません。
 
 1. Quest 3で開発者モードとUSBデバッグを有効にして、ADBで接続します。
-2. `adb install -r loki-kiss-quest.apk`
-3. ライブラリの「ロキと、キス Quest」を開きます。
+2. PC に `loki-kiss-quest.apk` をダウンロードします。
+3. `adb install -r loki-kiss-quest.apk`
+4. ライブラリの「ロキと、キス Quest」を開きます。
 
 配布用APKには、開発PCで生成した `assets/voice/*.wav` を同梱します。利用者側で音声モデルやMuseのトークンは不要です。
 
